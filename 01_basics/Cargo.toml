@@ -1,0 +1,7 @@
+[package]
+name = "basics-01"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# No external dependencies needed for std::net
